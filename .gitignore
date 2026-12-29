@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# Your own files and the search index built from them stay on your computer.
+documents/*
+!documents/.gitkeep
+index/
+evaluation/
+.DS_Store

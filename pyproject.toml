@@ -1,0 +1,23 @@
+[project]
+name = "docs-agent"
+version = "0.1.0"
+description = "Ask questions about your own PDF, PowerPoint and Word files with a local language model."
+requires-python = ">=3.11"
+dependencies = [
+  "docling-slim[convert-core,format-pdf,format-office,feat-chunking]>=2.159",
+  "smolagents[openai]>=1.26",
+  "numpy",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["docs_agent"]
+
+[tool.ruff]
+line-length = 110

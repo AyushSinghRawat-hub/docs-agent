@@ -1,0 +1,3 @@
+# qwen2.5:7b with room for more text. The default of 4096 tokens is too small for an agent.
+FROM qwen2.5:7b
+PARAMETER num_ctx 8192

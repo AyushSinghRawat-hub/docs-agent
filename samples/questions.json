@@ -1,0 +1,138 @@
+[
+ {
+  "question": "How many milk drinks can the B-200 make in an hour?",
+  "expected": "\\b41\\b",
+  "file": "coffee-machine-datasheet.pdf",
+  "locations": [
+   "page 2"
+  ]
+ },
+ {
+  "question": "How heavy is the B-300?",
+  "expected": "18\\.1",
+  "file": "coffee-machine-datasheet.pdf",
+  "locations": [
+   "page 2"
+  ]
+ },
+ {
+  "question": "Which model has a 1450 W boiler?",
+  "expected": "B-100",
+  "file": "coffee-machine-datasheet.pdf",
+  "locations": [
+   "page 2"
+  ]
+ },
+ {
+  "question": "How loud is the grinder?",
+  "expected": "\\b62\\b",
+  "file": "coffee-machine-datasheet.pdf",
+  "locations": [
+   "page 2"
+  ]
+ },
+ {
+  "question": "Can I clean the machine with vinegar?",
+  "expected": "\\bno\\b|not|damage",
+  "file": "coffee-machine-datasheet.pdf",
+  "locations": [
+   "page 3"
+  ]
+ },
+ {
+  "question": "Who do I write to if my machine is broken?",
+  "expected": "repairs@brellin\\.example",
+  "file": "coffee-machine-datasheet.pdf",
+  "locations": [
+   "page 3"
+  ]
+ },
+ {
+  "question": "How long is the grinder covered by the warranty?",
+  "expected": "\\b5 years|five years",
+  "file": "coffee-machine-datasheet.pdf",
+  "locations": [
+   "page 3"
+  ]
+ },
+ {
+  "question": "What is the full-day allowance for a trip to Italy?",
+  "expected": "\\b42\\b",
+  "file": "employee-handbook.docx",
+  "locations": [
+   "Daily allowance"
+  ]
+ },
+ {
+  "question": "I have 8 unused vacation days. How many can I keep for next year?",
+  "expected": "\\b(5|five)\\b",
+  "file": "employee-handbook.docx",
+  "locations": [
+   "Annual leave"
+  ]
+ },
+ {
+  "question": "Do I need approval for an expense of 300 euros?",
+  "expected": "\\byes\\b|need",
+  "file": "employee-handbook.docx",
+  "locations": [
+   "Expenses"
+  ]
+ },
+ {
+  "question": "On which day is everybody in the office?",
+  "expected": "Tuesday",
+  "file": "employee-handbook.docx",
+  "locations": [
+   "Working from home"
+  ]
+ },
+ {
+  "question": "What does the biggest model cost?",
+  "expected": "2,?150",
+  "file": "launch-plan.pptx",
+  "locations": [
+   "slide 3"
+  ]
+ },
+ {
+  "question": "When can customers in Spain buy the machines?",
+  "expected": "September",
+  "file": "launch-plan.pptx",
+  "locations": [
+   "slide 2"
+  ]
+ },
+ {
+  "question": "Why could the launch be delayed?",
+  "expected": "display",
+  "file": "launch-plan.pptx",
+  "locations": [
+   "slide 5"
+  ]
+ },
+ {
+  "question": "What color is the B-100?",
+  "expected": null,
+  "file": null,
+  "locations": []
+ },
+ {
+  "question": "How many sick days do employees get?",
+  "expected": null,
+  "file": null,
+  "locations": []
+ },
+ {
+  "question": "What does a replacement water filter cost?",
+  "expected": null,
+  "file": null,
+  "locations": []
+ },
+ {
+  "question": "When do sales start in Italy?",
+  "expected": null,
+  "file": null,
+  "locations": []
+ }
+]
