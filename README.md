@@ -86,3 +86,7 @@ The unit tests need no models: `uv run pytest`.
 - Drawings and charts become loose labels and numbers.
 - The check compares single words and numbers. It can't notice a wrong conclusion or a value from the wrong row.
 - An answer takes about 10 to 60 seconds on a laptop with 16 GB of memory.
+
+## License
+
+[MIT](LICENSE)

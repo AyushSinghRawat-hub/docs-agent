@@ -3,6 +3,8 @@ name = "docs-agent"
 version = "0.1.0"
 description = "Ask questions about your own PDF, PowerPoint and Word files with a local language model."
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = [
   "docling-slim[convert-core,format-pdf,format-office,feat-chunking]>=2.159",
   "smolagents[openai]>=1.26",
